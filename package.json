@@ -4,7 +4,7 @@
   "description": "XYRON CENTER - Standalone Full-Screen Sci-Fi HUD Workstation Telemetry & Terminal Utility",
   "main": "src/main/index.js",
   "author": "Xyron",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "private": true,
   "scripts": {
     "start": "electron .",

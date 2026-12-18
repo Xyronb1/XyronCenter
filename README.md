@@ -18,7 +18,7 @@
 <img src="https://img.shields.io/badge/Electron-45-000000?style=flat-square&logo=electron&logoColor=white" alt="Electron 45" />
 <img src="https://img.shields.io/badge/terminal-ConPTY%20%2B%20xterm.js-000000?style=flat-square&logo=windowsterminal&logoColor=white" alt="ConPTY + xterm.js" />
 <img src="https://img.shields.io/badge/tests-14%20suites%20passing-000000?style=flat-square&logo=checkmarx&logoColor=white" alt="Tests" />
-<img src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" alt="MIT License" />
+<img src="https://img.shields.io/badge/license-Apache--2.0-000000?style=flat-square" alt="Apache License 2.0" />
 
 <br /><br />
 
@@ -438,7 +438,7 @@ Contributions are welcome, from typo fixes to new telemetry sources. Read [CONTR
 
 ## License
 
-Released under the [MIT License](LICENSE). Free to use, modify and share, with the copyright notice kept intact.
+Released under the [Apache License 2.0](LICENSE). Free to use, modify and share, with the license and [NOTICE](NOTICE) kept intact.
 
 ## Acknowledgements
 

@@ -47,4 +47,4 @@ Use the [issue templates](../../issues/new/choose). For a bug, include your Wind
 
 Security problems should **not** go into public issues. See [SECURITY.md](SECURITY.md).
 
-By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).
+By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).
